@@ -1,0 +1,30 @@
+# Models
+*.pt
+models/
+rtdetr-l.pt
+yolo26x.pt
+yolov8x.pt
+
+# Output
+output/
+*.mp4
+*.csv
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+.gemini/
+
+# Others
+*.bat
+pytorch_compatibility.md
+install_pytorch_gpu.bat
+setup_env.bat
